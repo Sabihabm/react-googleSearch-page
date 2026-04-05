@@ -1,0 +1,32 @@
+.image {
+  height: 20px;
+  width: 20px;
+}
+.SuggestionItem-content {
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+  width: 70vw;
+  margin: 4px;
+}
+
+.suggestion-line {
+  list-style: none;
+  font-size: 14px;
+  font-family: 'Roboto';
+  color: #475569;
+}
+.button {
+  border-width: 0px;
+  background-color: transparent;
+  cursor: pointer;
+  outline: none;
+  align-items: end;
+}
+
+
+@media screen and (min-width:768px){
+    .SuggestionItem-content{
+        width: 30vw;
+    }
+}
