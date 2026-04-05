@@ -1,16 +1,111 @@
-# React + Vite
+# 🔍 Google Suggestions App (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive **Google Suggestions UI clone** built using React.
+This app allows users to search and filter suggestions dynamically.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ✅ Displays all suggestions initially
+* ✅ Filters suggestions based on user input
+* ✅ Case-insensitive search functionality
+* ✅ Click on arrow to autofill search input
+* ✅ Clean and responsive UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React JS (Class Components)
+* JavaScript (ES6)
+* HTML5
+* CSS3
+
+---
+
+## 📂 Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── GoogleSuggestions/
+│   │   ├── index.js
+│   │   └── index.css
+│   │
+│   ├── SuggestionItem/
+│       ├── index.js
+│       └── index.css
+│
+├── App.js
+├── App.css
+└── index.js
+```
+
+---
+
+## ⚙️ Functionalities
+
+### 🔹 Initial State
+
+* All suggestions from `suggestionsList` are displayed
+
+### 🔹 Search Functionality
+
+* Suggestions are filtered based on input
+* Filtering is **case-insensitive**
+
+### 🔹 Arrow Click Behavior
+
+* Clicking the arrow button:
+
+  * Updates the search input
+  * Displays the selected suggestion
+
+---
+
+## 🧠 Key Concepts Used
+
+* React **State Management**
+* **Props** handling
+* Controlled components (`input`)
+* Event handling (`onChange`, `onClick`)
+* Array methods (`filter`, `find`, `map`)
+
+---
+
+## 📸 UI Preview
+
+* Google-style search bar
+* Suggestion list with clickable arrow icons
+
+---
+
+## ▶️ How to Run the Project
+
+```bash
+npm install
+npm start
+```
+
+---
+
+## 💡 Future Improvements
+
+* Add keyboard navigation (↑ ↓ Enter)
+* Highlight matching text
+* Add debounce for performance
+* Convert to React Hooks
+
+---
+
+## 🙌 Acknowledgement
+
+Inspired by Google Search UI for learning React concepts.
+
+---
+
+## 📌 Author
+
+**Sabiha**
